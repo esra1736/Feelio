@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo img {
+  height: 30px;       
+  display: block;
+}
+
+.logo {
+  text-decoration: none;
+}
+
+.logo:hover img {
+  opacity: 0.85;
+}
+.nav-links a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
